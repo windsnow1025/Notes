@@ -16,7 +16,7 @@ Shortcut Guide: Win + Shift + /
 
 | Key     | Operation              |
 |---------|------------------------|
-| Alt+R   | Recording              |
+| Alt+R   | Xbox Recording         |
 | E       | Open File Explorer     |
 | I       | Open Settings          |
 | G       | Xbox Game Bar          |
